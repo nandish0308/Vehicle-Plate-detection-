@@ -1,0 +1,22 @@
+# Core Machine Learning & Vision
+torch
+torchvision
+ultralytics
+easyocr
+
+# Data Handling & Math
+numpy
+pandas
+PyYAML
+tabulate
+
+# Image Processing
+opencv-python
+pillow
+imutils
+
+# Visualization & Interface
+matplotlib
+ipywidgets
+ipython
+streamlit
